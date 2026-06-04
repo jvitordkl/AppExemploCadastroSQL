@@ -1,0 +1,88 @@
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe.config
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.pdb
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.AssemblyReference.cache
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Form1.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormCadastro.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsulta.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsultaComb.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormLista.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Properties.Resources.resources
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.GenerateResource.cache
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.CoreCompileInputs.cache
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.exe
+C:\Users\reina\source\repos\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.pdb
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.AssemblyReference.cache
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.exe
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.pdb
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe.config
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.pdb
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Form1.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormCadastro.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsulta.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsultaComb.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormLista.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Properties.Resources.resources
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.GenerateResource.cache
+C:\Users\reina\OneDrive\Área de Trabalho\Documentos\Projetos Aula 2025\LPV1\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.CoreCompileInputs.cache
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe.config
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.pdb
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.AssemblyReference.cache
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Form1.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormCadastro.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsulta.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsultaComb.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormLista.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Properties.Resources.resources
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.GenerateResource.cache
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.CoreCompileInputs.cache
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.exe
+C:\Users\2301059\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.pdb
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe.config
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.exe
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\AppExemploCadastro.pdb
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.AssemblyReference.cache
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.exe.config
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Form1.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormCadastro.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsulta.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormConsultaComb.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Formulario.FormLista.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.Properties.Resources.resources
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.GenerateResource.cache
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.exe
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemploCadastro.pdb
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\Google.Protobuf.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\MySql.Data.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Buffers.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Memory.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\ZstdSharp.dll
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\Google.Protobuf.pdb
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\Google.Protobuf.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\MySql.Data.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Buffers.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Memory.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Vitor\Downloads\AppExemploCadastro\AppExemploCadastro\obj\Debug\AppExemp.81A379D7.Up2Date

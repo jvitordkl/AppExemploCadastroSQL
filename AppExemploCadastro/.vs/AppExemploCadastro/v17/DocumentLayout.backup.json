@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|c:\\users\\vitor\\downloads\\appexemplocadastro\\appexemplocadastro\\appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormCadastro.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA7wB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:49:58.047Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormCadastro.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormCadastro.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormCadastro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T14:33:25.964Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormConsultaComb.cs",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:49:50.96Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormConsultaComb.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "ToolTip": "C:\\Users\\Vitor\\Downloads\\AppExemploCadastro\\AppExemploCadastro\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:49:48.858Z",
+              "IsPinned": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
